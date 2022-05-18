@@ -1,11 +1,12 @@
-### Firstly, you need to import `mongoose` package.
+# DB Connection
+Firstly, you need to import `mongoose` package.
 ```js
 const mongoose = require("mongoose");
 ```
 
 ***
 
-### Then you can connect with your database.
+Then you can connect with your database.
 ```js
 mongoose.connect(
   "SERVER_URL",
